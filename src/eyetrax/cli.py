@@ -45,7 +45,7 @@ def parse_common_args():
         "--grid-margin",
         type=float,
         default=0.10,
-        help="Margin ratio for dense calibration (default 0.10 = 10%)",
+        help="Margin ratio for dense calibration (default 0.10 = 10%%)",
     )
     parser.add_argument(
         "--background",
